@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-11-21
+
+- **diaz** — [Fischler 2001: Theorems 2.1, 2.3, 5.3, Cor. 6.5, and
+  four pencil forms](missions/diaz/2026-11-21-fischler-2001-pencils.md)
+
 ## 2026-11-18
 
 - **diaz** — [DALAG §12.1 completed, and Fischler 2001 Section
