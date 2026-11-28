@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-11-22
+
+- **diaz** — [The ranking withdrawn, and a Palomar
+  record](missions/diaz/2026-11-22-ranking-withdrawn.md)
+
 ## 2026-11-21
 
 - **diaz** — [Fischler 2001: Theorems 2.1, 2.3, 5.3, Cor. 6.5, and
