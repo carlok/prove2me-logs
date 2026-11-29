@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-11-29
+
+- **diaz** — [Fischler's Theorem 5.1, and DALAG Prop. 12.5 in three
+  forms](missions/diaz/2026-11-29-fischler-th51-and-dalag-prop-12-5.md)
+
 ## 2026-11-28
 
 - **diaz** — [Four exponentials in transcendence degree one,
