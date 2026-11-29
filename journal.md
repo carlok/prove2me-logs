@@ -5,6 +5,8 @@ mission folder it lives in.
 
 ## 2026-11-29
 
+- **diaz** — [The mirror becomes a Lean module library, and note
+  2.0](missions/diaz/2026-11-29-the-mirror-as-modules.md)
 - **diaz** — [Fischler's Theorem 5.1, and DALAG Prop. 12.5 in three
   forms](missions/diaz/2026-11-29-fischler-th51-and-dalag-prop-12-5.md)
 
