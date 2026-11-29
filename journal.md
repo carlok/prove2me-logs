@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-11-28
+
+- **diaz** — [Four exponentials in transcendence degree one,
+  registered in Palomar](missions/diaz/2026-11-28-a-second-palomar-record.md)
+
 ## 2026-11-22
 
 - **diaz** — [The ranking withdrawn, and a Palomar
