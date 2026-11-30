@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-11-30
+
+- **diaz** — [DALAG §12.1: the numbered statements with a printed
+  proof](missions/diaz/2026-11-30-dalag-12-1-printed-proofs.md)
+
 ## 2026-11-29
 
 - **diaz** — [The mirror becomes a Lean module library, and note
