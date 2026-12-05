@@ -12,8 +12,8 @@ registered in the Palomar registry of machine-checked proofs on
 
 - **The theorem.** Let λ₁, …, λₙ be logarithms of algebraic numbers,
   linearly independent over ℚ, and let β₀, …, βₙ be algebraic numbers,
-  not all zero. Then β₀ + β₁λ₁ + ⋯ + βₙλₙ ≠ 0 (Baker 1966). In the
-  extract it is
+  not all zero. Then β₀ + β₁λ₁ + ⋯ + βₙλₙ ≠ 0 (Baker 1966–67; the
+  constant term β₀ is in part III, 1967). In the extract it is
   `BakerLinearForms.baker_linear_forms_in_logarithms_theorem`.
 - **The extract.** The theorem's import closure, 35 modules and 6,963
   lines, was copied into
@@ -32,7 +32,8 @@ registered in the Palomar registry of machine-checked proofs on
   [LeanPool/lean-pool#1185](https://github.com/LeanPool/lean-pool/pull/1185)
   adds the theorem as `LeanPool/BakerLinearForms`: 25 modules, 4,250
   lines. Its CI passed on the first commit; a second commit answers the
-  review bot's one finding.
+  review bot's one finding. The maintainer approved it on 5 December,
+  after pushing two commits that correct the sources (below).
 
 ## How
 
@@ -54,7 +55,7 @@ theorem compiles as a proof of the registered statement.
 ## What is not proved
 
 - **Nothing here is new mathematics,** and the formal proof is not the
-  only one. Baker's theorem dates from 1966. A HOL Light development
+  only one. Baker's theorem dates from 1966–67. A HOL Light development
   (7 November) and other Lean developments cover it, as the extract's
   README lists. One of them is M. Karatarakis's branch, which
   formalises the same chapter of Waldschmidt's book by the same route
@@ -62,7 +63,15 @@ theorem compiles as a proof of the registered statement.
 - **Only the qualitative theorem.** No lower bound for the linear form
   is stated; the effective theorems of Baker and of Baker–Wüstholz are
   not formalised.
-- **The LeanPool pull request is under review,** not merged.
+- **The LeanPool pull request is approved,** not yet merged. Its
+  review found that Baker's theorem also follows from Waldschmidt's
+  quotient theorem, already in the pool (`roy-strong-six`).
+- **The sources were cited too loosely.** The extract dated the
+  theorem to 1966, but part I treats linear forms without a constant
+  term; part III (1967) gives β₀. The review also found that the card
+  credited the Schwarz lemma with making the auxiliary function vanish
+  on the grid; that step is Cauchy's estimate against Liouville's
+  inequality. The mirror and the extract were corrected the same day.
 - **Two of the reused Tau Ceti modules** cite Karatarakis's branch in
   their references, so the pool version rests on code that does. The
   pull request and the project card say so.
