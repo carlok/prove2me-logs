@@ -71,7 +71,12 @@ theorem compiles as a proof of the registered statement.
   term; part III (1967) gives β₀. The review also found that the card
   credited the Schwarz lemma with making the auxiliary function vanish
   on the grid; that step is Cauchy's estimate against Liouville's
-  inequality. The mirror and the extract were corrected the same day.
+  inequality. The same day the mirror, the extract, the companion note
+  (version 2.2), two research notes, the older Palomar draft and eight
+  platform pages were corrected. A ninth page,
+  `Schanuel.baker_linear_forms_in_logarithms`, belongs to another
+  submitter and cannot be edited from this account; it still says 1966.
+  The Palomar record and earlier releases of the note are unchanged.
 - **Two of the reused Tau Ceti modules** cite Karatarakis's branch in
   their references, so the pool version rests on code that does. The
   pull request and the project card say so.
