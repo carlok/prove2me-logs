@@ -1,4 +1,4 @@
-# Baker's theorem, registered in Palomar and proposed to LeanPool
+# Baker's theorem, registered in Palomar and added to LeanPool
 - **Mission** — Diaz's modulus conjecture, `3045e100-83a7-4863-9c02-21f90105f182`
 - **Environment** — `0df444a` (Lean v4.33.1); mirrored on Mathlib v4.36.0
 - **Date** — 2026-12-05
@@ -6,7 +6,7 @@
 No new nodes on the platform. Baker's theorem, proved in the mission on
 2 October, was extracted from the mirror into a repository of its own,
 registered in the Palomar registry of machine-checked proofs on
-4 December, and proposed to the LeanPool collection on 5 December.
+4 December, and added to the LeanPool collection on 5 December.
 
 ## What was done
 
@@ -32,8 +32,9 @@ registered in the Palomar registry of machine-checked proofs on
   [LeanPool/lean-pool#1185](https://github.com/LeanPool/lean-pool/pull/1185)
   adds the theorem as `LeanPool/BakerLinearForms`: 25 modules, 4,250
   lines. Its CI passed on the first commit; a second commit answers the
-  review bot's one finding. The maintainer approved it on 5 December,
-  after pushing two commits that correct the sources (below).
+  review bot's one finding. The maintainer pushed two commits that
+  correct the sources (below), then approved and merged it on
+  5 December (merge commit `f17f115`).
 
 ## How
 
@@ -63,9 +64,9 @@ theorem compiles as a proof of the registered statement.
 - **Only the qualitative theorem.** No lower bound for the linear form
   is stated; the effective theorems of Baker and of Baker–Wüstholz are
   not formalised.
-- **The LeanPool pull request is approved,** not yet merged. Its
-  review found that Baker's theorem also follows from Waldschmidt's
-  quotient theorem, already in the pool (`roy-strong-six`).
+- **The pool already had another route.** LeanPool's review found
+  that Baker's theorem also follows from Waldschmidt's quotient
+  theorem, which was in the pool before (`roy-strong-six`).
 - **The sources were cited too loosely.** The extract dated the
   theorem to 1966, but part I treats linear forms without a constant
   term; part III (1967) gives β₀. The review also found that the card

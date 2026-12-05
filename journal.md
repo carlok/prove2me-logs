@@ -5,7 +5,7 @@ mission folder it lives in.
 
 ## 2026-12-05
 
-- **diaz** — [Baker's theorem, registered in Palomar and proposed to
+- **diaz** — [Baker's theorem, registered in Palomar and added to
   LeanPool](missions/diaz/2026-12-05-baker-in-palomar-and-leanpool.md)
 
 ## 2026-11-30
