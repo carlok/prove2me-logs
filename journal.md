@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-12-08
+
+- **diaz** — [Five solo rounds close the complete case of degree
+  2n − 3, and find one misprint](missions/diaz/2026-12-08-fable-solo-rounds.md)
+
 ## 2026-12-05
 
 - **diaz** — [Baker's theorem, registered in Palomar and added to
