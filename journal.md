@@ -5,6 +5,8 @@ mission folder it lives in.
 
 ## 2026-12-09
 
+- **diaz** — [Theorem D proved in Lean and on
+  Prove2Me](missions/diaz/2026-12-09-theorem-d-lean.md)
 - **diaz** — [Blind referees pass Theorems A–D; Sylvester on
   Hankel forms in Lean](missions/diaz/2026-12-09-referees-sylvester.md)
 
