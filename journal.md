@@ -3,6 +3,11 @@
 Newest first. Each line links the full entry; the bold word is the
 mission folder it lives in.
 
+## 2026-12-09
+
+- **diaz** — [Blind referees pass Theorems A–D; Sylvester on
+  Hankel forms in Lean](missions/diaz/2026-12-09-referees-sylvester.md)
+
 ## 2026-12-08
 
 - **diaz** — [Five solo rounds close the complete case of degree
