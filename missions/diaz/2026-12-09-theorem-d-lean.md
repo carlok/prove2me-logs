@@ -43,10 +43,18 @@ All 50 nodes are Proved. Milestones 245–249: Theorem D, Steps 1–3
 mission-member endpoint still fails, so the join checks are
 deferred, as in RC12.
 
+## Mirror
+
+The same evening the 50 nodes were ported to diaz-modulus-lean
+(790 of 790, axiom audit 360, CI green on `ad432ce`). The
+blueprint gained chapter 14, on small squares of polynomial
+spaces; the ranking chapter moved to 15 and lists Theorem D as its
+one result that is not routine. The companion note was released
+as version 2.3 (58 pages).
+
 ## Status
 
 Tier: not found in the sources read; tier 1 by Carlo's gate once
-in Lean and in the blueprint (the blueprint chapter is still to
-come). Next, in order: the mirror with its documentation, a
+in Lean and in the blueprint, both now done. Next, in order: a
 `-palomar` repository, Palomar, LeanPool, and only then a letter to
 the authors.
